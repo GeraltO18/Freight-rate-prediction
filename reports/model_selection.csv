@@ -1,0 +1,16 @@
+study,setting,MAPE_%,MAE_$,RMSE_$,WAPE_%,bias_%
+A,lane shrinkage k=0.25,1.481,34.805,50.349,1.467,0.002
+A,lane shrinkage k=0.5,1.475,34.611,50.036,1.459,-0.001
+A,lane shrinkage k=1,1.473,34.471,49.79,1.453,-0.005
+A,lane shrinkage k=3,1.488,34.63,49.918,1.46,0.001
+A,lane shrinkage k=6,1.509,35.047,50.505,1.477,-0.002
+A,no lane effect,1.597,36.902,53.151,1.556,-0.004
+B,ramp window 30 days,1.493,34.732,50.051,1.464,0.016
+B,ramp window 50 days,1.488,34.63,49.918,1.46,0.001
+B,ramp window 60 days,1.481,34.472,49.712,1.453,0.014
+C,"default (leaves 31, min leaf 30)",1.488,34.63,49.918,1.46,0.001
+C,leaves 15,1.481,34.487,49.683,1.454,0.002
+C,leaves 63,1.509,35.053,50.602,1.478,-0.017
+D,monotonic distance & weight,1.505,34.994,50.551,1.475,0.006
+E,shared market model,1.572,36.603,52.994,1.543,-0.005
+E,market model per equipment (default),1.488,34.63,49.918,1.46,0.001

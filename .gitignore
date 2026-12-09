@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local config and logs
+.mplconfig/
+*.log
+
+# Personal notes (Loom script, original task text): not part of the submission
+docs/
